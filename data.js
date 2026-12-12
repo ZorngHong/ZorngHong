@@ -39,7 +39,7 @@ window.PORTFOLIO_DATA = {
         id: "portrait-studio",
         label: "Studio 01",
         caption: "Executive Dark Blazer",
-        src: "./images/portrait-2.jpg"
+        src: "./images/portrait-1.jpg"
       },
       {
         id: "portrait-tech",
