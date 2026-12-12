@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="CHHOEURN ZORNGHONG — Network Engineer &amp; SOC Analyst. Editorial portfolio featuring network engineering, SIEM telemetry, threat forensics, skills, projects, and consulting."
+  />
+  <title>CHHOEURN ZORNGHONG — Network Engineer &amp; SOC Analyst</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1220'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%2322D3EE'%3ECZ%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("portfolio-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {
+        // Ignore storage access errors
+      }
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="nav-brand">
+        <span class="brand-mark" id="brand-initials">CZ</span>
+        <span class="brand-name" id="brand-name">CHHOEURN ZORNGHONG</span>
+      </a>
+
+      <nav class="site-nav" id="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#achievements">Achievements</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#business">Business</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="theme-toggle-btn header-theme-toggle"
+          id="header-theme-toggle"
+          data-theme-toggle
+          type="button"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span class="theme-toggle-text" data-theme-label>Dark Mode</span>
+        </button>
+        <a class="btn btn-dark btn-sm header-cta" href="#contact">Let's Talk</a>
+        <button
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="container mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a class="mobile-nav-link" href="#about">About</a>
+        <a class="mobile-nav-link" href="#achievements">Achievements</a>
+        <a class="mobile-nav-link" href="#skills">Skills</a>
+        <a class="mobile-nav-link" href="#projects">Projects</a>
+        <a class="mobile-nav-link" href="#business">Business</a>
+        <a class="mobile-nav-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-left reveal">
+          <div class="location-pill">
+            <span class="icon-slot text-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span id="hero-location">Phnom Penh, Cambodia · Remote Ready</span>
+          </div>
+
+          <div class="hero-heading-group">
+            <h1 class="hero-name" id="hero-name">CHHOEURN ZORNGHONG</h1>
+            <p class="hero-role" id="hero-role">Network Engineer &amp; SOC Analyst</p>
+          </div>
+
+          <p class="hero-intro" id="hero-intro">
+            Architecting segmented, high-availability networks and monitoring security telemetry to detect, investigate, and neutralize threats before they disrupt operations.
+          </p>
+
+          <div class="quick-facts" id="hero-quick-facts"></div>
+
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#projects">
+              <span>Explore Projects</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Center Column: Floating Portrait Cutout + Switcher -->
+        <div class="hero-center reveal">
+          <div class="portrait-stage" id="hero-portrait-wrap">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                class="portrait-img"
+                id="hero-portrait-img"
+                src="./images/portrait-1.jpg"
+                alt="CHHOEURN ZORNGHONG studio portrait"
+              />
+              <div class="portrait-fallback" id="hero-portrait-fallback" hidden>
+                <div class="portrait-monogram" id="portrait-initials">CZ</div>
+                <p class="portrait-fallback-label" id="portrait-caption-fallback">Studio Portrait</p>
+              </div>
+
+              <div class="portrait-bar">
+                <div class="portrait-bar-meta">
+                  <span class="portrait-bar-tag" id="portrait-label">Studio 01</span>
+                  <p class="portrait-bar-caption" id="portrait-caption">Executive Dark Blazer</p>
+                </div>
+                <button
+                  class="portrait-switch-btn"
+                  id="portrait-switch-btn"
+                  type="button"
+                  aria-label="Switch portrait image"
+                >
+                  <svg class="switch-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+                  <span>Switch</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Status, Latest Project, Animated Stats -->
+        <div class="hero-right reveal">
+          <div class="status-card">
+            <div class="status-head">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="mono-eyebrow" id="status-badge">ACTIVE STATUS</span>
+            </div>
+            <h2 class="status-title" id="status-headline">
+              Operating SOC Detection Labs &amp; Resilient Network Engineering
+            </h2>
+            <p class="status-desc" id="status-detail">
+              Currently expanding MITRE ATT&amp;CK correlation rules in Splunk/Wazuh alongside multi-VLAN firewall automation.
+            </p>
+          </div>
+
+          <a class="latest-card" id="latest-project-link" href="#projects">
+            <div class="latest-top">
+              <span class="mono-eyebrow muted" id="latest-project-eyebrow">LATEST PROJECT</span>
+              <span class="latest-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="latest-title" id="latest-project-title">Enterprise SOC Detection &amp; Telemetry Lab</p>
+            <p class="latest-metric" id="latest-project-metric">15+ Custom Correlation Rules</p>
+          </a>
+
+          <div class="stats-card">
+            <p class="stats-eyebrow">PORTFOLIO METRICS</p>
+            <div class="stats-grid" id="hero-stats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow" id="about-eyebrow">01 / ABOUT</p>
+          <h2 class="section-title" id="about-headline">
+            Bridging infrastructure resilience with proactive threat defense.
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            <blockquote class="pull-quote" id="about-quote"></blockquote>
+            <p class="about-intro" id="about-intro"></p>
+          </div>
+
+          <div class="about-cards">
+            <article class="editorial-card editorial-card-soft reveal" id="about-education"></article>
+            <article class="editorial-card editorial-card-soft reveal" id="about-interests"></article>
+            <article class="editorial-card reveal" id="about-goals"></article>
+            <article class="editorial-card editorial-card-navy reveal" id="about-philosophy"></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section section-tinted" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">02 / ACHIEVEMENTS</p>
+          <h2 class="section-title">Key technical milestones &amp; recognized capabilities.</h2>
+          <p class="section-subtitle">
+            Structured across operational security engineering, resilient network architecture, and threat forensics.
+          </p>
+        </div>
+
+        <div class="achievements-board reveal" id="achievements-list"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section (DATA / BUILD / TOOLS) -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header-flex reveal">
+          <div class="section-header compact">
+            <p class="section-eyebrow" id="skills-eyebrow">03 / SKILLS &amp; STACK</p>
+            <h2 class="section-title" id="skills-headline">
+              Engineered across data telemetry, full-stack automation, and core infrastructure.
+            </h2>
+          </div>
+
+          <div class="pill-bar" id="skills-filter-bar" role="group" aria-label="Filter skill categories"></div>
+        </div>
+
+        <div class="skills-categories" id="skills-categories"></div>
+      </div>
+    </section>
+
+    <!-- Projects Visual Gallery -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header-flex reveal">
+          <div class="section-header compact">
+            <p class="section-eyebrow">04 / PROJECTS</p>
+            <h2 class="section-title">Selected infrastructure &amp; SOC case studies.</h2>
+            <p class="section-subtitle">
+              Interactive visual gallery covering detection engineering, segmented network design, packet forensics, and SecOps automation.
+            </p>
+          </div>
+
+          <div class="pill-bar" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Business Section -->
+    <section class="section" id="business">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">05 / BUSINESS &amp; CONSULTING</p>
+          <h2 class="section-title">Independent brands &amp; technical advisory.</h2>
+          <p class="section-subtitle">
+            Focused network security consulting, VLAN hardening, and detection engineering services.
+          </p>
+        </div>
+
+        <div class="business-grid" id="business-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">06 / CONTACT</p>
+          <h2 class="section-title">Let's secure and engineer your next system.</h2>
+          <p class="section-subtitle">
+            Available for Network Engineering, SOC Analyst roles, and infrastructure security consulting.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <div class="email-card">
+              <div class="min-w-0">
+                <p class="meta-label">Direct Email</p>
+                <p class="email-value" id="contact-email">you@example.com</p>
+              </div>
+              <button class="copy-btn" id="copy-email-btn" type="button">Copy</button>
+            </div>
+
+            <div class="social-cards" id="contact-socials"></div>
+
+            <div class="location-banner">
+              <span class="banner-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <p id="contact-location-label">Phnom Penh, Cambodia · Open to Remote</p>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="sender-name">Your Name</label>
+                <input id="sender-name" name="name" type="text" required placeholder="Jane Doe" autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="sender-email">Your Email</label>
+                <input id="sender-email" name="email" type="email" required placeholder="jane@company.com" autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Share your role, network security scope, or project details..."
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button class="btn btn-dark" type="submit">
+                <span>Send via Email Client</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 CHHOEURN ZORNGHONG. All rights reserved.</p>
+      <div class="footer-actions">
+        <button
+          class="theme-toggle-btn"
+          id="theme-toggle"
+          data-theme-toggle
+          type="button"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span class="theme-toggle-text" id="theme-toggle-label" data-theme-label>Dark Mode</span>
+        </button>
+        <a class="back-top" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-panel" role="document">
+      <div class="modal-header">
+        <div>
+          <p class="modal-meta" id="modal-meta"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close project details">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
